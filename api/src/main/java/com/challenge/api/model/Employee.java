@@ -8,7 +8,7 @@ import java.util.UUID;
  * contract for the domain model of an Employee.
  */
 public interface Employee {
-
+    
     UUID getUuid();
 
     /**

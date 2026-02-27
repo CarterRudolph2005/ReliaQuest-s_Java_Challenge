@@ -1,1 +1,6 @@
 spring.application.name: entry-level-java-challenge
+
+# As mentioned in the Spring boot documentation in 8.1.1 (Error Handling)
+# Enables "RFC 9457 Problem Details" for secure, auto-configured error responses
+# reference: https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-ann-rest-exceptions.html
+spring.mvc.problemdetails.enabled: true 
