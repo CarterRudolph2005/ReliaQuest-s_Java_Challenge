@@ -1,4 +1,4 @@
-## I added implementtation notes at the end of this README
+## I added implementation notes at the end of this README
 # ReliaQuest's Entry-Level Java Challenge
 
 Please keep the following in mind while working on this challenge:
